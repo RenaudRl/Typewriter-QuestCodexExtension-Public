@@ -25,7 +25,7 @@
 
 QuestCodex Extension configuration is managed via TypeWriter's manifest system.
 
-**Requirements**: Typewriter `0.9.0-beta-177` on Paper, the Quest extension (`typewritermc:Quest`) and the
+**Requirements**: Typewriter `0.9.0-beta-178` on Paper, the Quest extension (`typewritermc:Quest`) and the
 GUI extension (`renaud:GuiAndDialogs`, [OmniGUI](https://github.com/RenaudRl/Typewriter-OmniGUIExtension)).
 BlueMap is only needed for the `bluemap_icon` entry.
 

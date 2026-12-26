@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "btcrenaud"
-version = "2.18.0"
+version = "2.18.1"
 
 // Resolved from the published OmniGUI release, not from a sibling project: this repository is
 // cloned on its own, so a project dependency would leave it unbuildable outside the workspace.
@@ -62,7 +62,7 @@ typewriter {
         name = "QuestCodex"
         shortDescription = "Create a Quest Codex in TypeWriter"
         description = """Typewriter extension module providing additional entries for the Typewriter plugin ecosystem. Supports Paper and Folia server platforms with full feature parity. This module extends the core functionality with specialized entries. Compatible with the official Typewriter engine and designed for standalone use."""
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
 
         dependencies {
